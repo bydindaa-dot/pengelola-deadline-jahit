@@ -1,1 +1,0 @@
-# pengelola-deadline-jahit
